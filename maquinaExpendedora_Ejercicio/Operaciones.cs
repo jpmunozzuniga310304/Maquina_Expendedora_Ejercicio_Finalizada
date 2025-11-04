@@ -28,6 +28,9 @@ namespace maquinaExpendedora_Ejercicio
         /// Cada cola alamacena la cantidad de productos disponibles para cada tipo de producto.
         /// </summary>
         public static Queue<int>[,] cola = new Queue<int>[4, 4];
+
+
+
         /// <summary>
         /// El diccionario que relaciona el codigo del producto con un identificador numérico.
         /// </summary>
@@ -71,7 +74,7 @@ namespace maquinaExpendedora_Ejercicio
         public static string buscarProducto(string codigo) // A0, A1, A2, A3
         {
             string respuesta = string.Empty;
-            switch (codigo)
+            switch (codigo.ToUpper())
             {
                 case "A1":
                     cola[0,0].Enqueue(1);
