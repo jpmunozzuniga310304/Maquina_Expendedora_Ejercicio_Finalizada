@@ -71,7 +71,7 @@ namespace maquinaExpendedora_Ejercicio
         public static string buscarProducto(string codigo) // A0, A1, A2, A3
         {
             string respuesta = string.Empty;
-            switch (codigo)
+            switch (codigo.ToUpper())
             {
                 case "A1":
                     cola[0,0].Enqueue(1);

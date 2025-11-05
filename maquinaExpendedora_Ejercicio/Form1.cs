@@ -46,7 +46,7 @@ namespace maquinaExpendedora_Ejercicio
         private void Form1_Load(object sender, EventArgs e)
         {
             //Parte encargada de cargar las imagenes de los productos en los botones correspondientes.
-            Image imagen1 = Image.FromFile(@"Imagenes\galletas_de_mantequilla_con_chocolate_55286_orig.jpg");
+            Image imagen1 = Image.FromFile(@"Imagenes\Imagen1.jpg");
             bproducto1.Image = imagen1;
             bproducto1.BackgroundImageLayout = ImageLayout.Zoom;
 
